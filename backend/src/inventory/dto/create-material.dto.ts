@@ -1,0 +1,6 @@
+export class CreateMaterialDto {
+  name: string
+  category: string
+  quantity: number
+  description?: string
+}
